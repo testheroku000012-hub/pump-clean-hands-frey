@@ -5,11 +5,11 @@
 [![reward](https://make.fun/badge/u-bryanphan-pump-fun-6h-paper-sprint-free-entry-e919cc81/testheroku000012-hub/pump-clean-hands-frey/reward.svg)](https://make.fun/bounty/u-bryanphan-pump-fun-6h-paper-sprint-free-entry-e919cc81?utm_source=github&utm_medium=readme&utm_campaign=u-bryanphan-pump-fun-6h-paper-sprint-free-entry-e919cc81)
 
 Clean-Hands Acceleration: a deterministic pump.fun paper-trading bot for the
-6-hour replay. It buys only mature curves (at least 1500 slots old, 2-40 SOL
+6-hour replay. It buys only mature curves (at least 1500 slots old, 2-25 SOL
 real reserve) whose creator wallet has never sold, while at least eight
 distinct buyers accelerate net flow of at least 1 SOL into the curve inside
 15 slots, price near its window high and no single buyer dominating the tape.
-It pyramids into strength (0.10 SOL first, 0.20 SOL adds while net flow
+It pyramids into strength (0.05 SOL first, 0.20 SOL adds while net flow
 stays at or above 1 SOL, 1.0 SOL maximum invested), exits on a 20% stop, a
 45% trailing stop, a creator sell, or a 1500-slot time limit, and keeps the
 20-coin round-trip guardrail with small probe round trips when filled coins
