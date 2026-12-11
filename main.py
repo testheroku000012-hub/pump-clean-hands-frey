@@ -12,12 +12,12 @@ creator is already exiting into. This bot only buys the intersection:
 * at least eight distinct buyers pushed net flow of at least 1 SOL into the
   curve inside the last 15 slots, with the newer half of that window
   carrying at least twice the older half (acceleration, not a single print);
-* price is up 5%-150% across the window and sits within 3% of its high;
-* the curve already holds 2-40 SOL of real reserve and is at least 1500
+* price is up 15%-150% across the window and sits within 3% of its high;
+* the curve already holds 2-25 SOL of real reserve and is at least 1500
   slots old, so the launch bundle has had time to reveal itself;
 * no single buyer accounts for more than 60% of the window's buy flow.
 
-Sizing pyramids into strength only: a 0.10 SOL first buy, then 0.20 SOL
+Sizing pyramids into strength only: a 0.05 SOL first buy, then 0.20 SOL
 adds while net window flow stays at or above 1 SOL, up to 1.0 SOL invested.
 Exits are a 20% stop against cost, a 45% trailing stop once value is at
 least 5% over cost, a creator-sell exit, or a 1500-slot time limit.
@@ -49,19 +49,19 @@ CURVE_FEE = 0.0125
 WINDOW = 15            # slots of tape the signal reads
 MIN_NET_SOL = 1.0      # net buy flow inside the window
 MIN_BUYERS = 8         # distinct buyers inside the window
-MIN_UP = 0.05          # price rise across the window
+MIN_UP = 0.15          # price rise across the window
 MAX_UP = 1.5
 ACCEL = 2.0            # newer-half net >= ACCEL * older-half net
 NEAR_HIGH = 0.97       # price within 3% of the window high
 MAX_BUYER_SHARE = 0.6
 MIN_RQ_SOL = 2.0
-MAX_RQ_SOL = 40.0
+MAX_RQ_SOL = 25.0
 MIN_AGE = 1500         # slots since CreateEvent
 MAX_ENTRIES = 3        # per coin, over the run
 COOLDOWN = 1000        # slots after an exit before re-entry
 
 # Sizing and exits.
-INITIAL_SOL = 0.10
+INITIAL_SOL = 0.05
 ADD_SOL = 0.20
 STAKE_SOL = 1.0
 ADD_MIN_NET_SOL = 1.0
